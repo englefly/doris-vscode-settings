@@ -65,5 +65,8 @@
     "java.compile.nullAnalysis.mode": "disabled",
     "java.configuration.maven.executable": "${env:MAVEN_HOME}/bin/mvn",
     "cmake.sourceDirectory": "${workspaceFolder}/be",
-    "java.configuration.updateBuildConfiguration": "interactive"
+    "java.configuration.updateBuildConfiguration": "interactive",
+    // 默认启动模式使用lightWeight模式,避免worktree索引占用内存
+    // Ctrl+Shift+P，打开 Preferences: Open Remote Settings，把 java.server.launchMode 设为 LightWeight。以后新开的 worktree 会自动继承这个设置
+    "java.server.launchMode": "Standard"
 }
