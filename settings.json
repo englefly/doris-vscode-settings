@@ -68,5 +68,10 @@
     "java.configuration.updateBuildConfiguration": "interactive",
     // 默认启动模式使用lightWeight模式,避免worktree索引占用内存
     // Ctrl+Shift+P，打开 Preferences: Open Remote Settings，把 java.server.launchMode 设为 LightWeight。以后新开的 worktree 会自动继承这个设置
-    "java.server.launchMode": "Standard"
+    "java.server.launchMode": "Standard",
+    "clangd.path": "clangd",
+    "clangd.useScriptAsExecutable": true,
+    "clangd.arguments": [
+        "--compile-commands-dir=${workspaceFolder}/be/build_ASAN"
+    ]
 }
